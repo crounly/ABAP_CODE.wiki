@@ -4,6 +4,8 @@
 En este repositorio encentraras el código ABAP de todos los programas que he escrito para mi blog [Código de Retorno](https://http://codigoderetorno.blogspot.com/).
 
 ## Listado completo de programas ABAP
++ **ZZREAD_TABLE_BINARY**\
+Ejemplo de como usar correctamente la búsqueda binaria con la instrucción READ TABLE
 
 + **ZZ_PRUEBA_ANEXOS_GOS**\
 Ejemplo para crear, visualizar y borrar documentos anexos desde un programa ABAP.\
